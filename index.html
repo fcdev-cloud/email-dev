@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email Development Portfolio | Frank Collins</title>
+  <meta name="description" content="Hand-coded, responsive HTML email samples by Frank Collins.">
+  <style>
+    :root{
+      --bg:#F6F6F4; --card:#FFFFFF; --text:#1A1D21; --muted:#5B636B; --line:#E2E4E7; --accent:#003680;
+    }
+    @media (prefers-color-scheme:dark){
+      :root{ --bg:#121417; --card:#1B1F24; --text:#EEF0F2; --muted:#A7AFB7; --line:#2C3238; --accent:#8FB0E8; }
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;}
+    .wrap{max-width:960px;margin:0 auto;padding:56px 24px 64px;}
+    header h1{margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15;}
+    header p{margin:0 0 6px;color:var(--muted);max-width:680px;}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none;}
+    .tags li{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);}
+    h2{margin:48px 0 4px;font-size:22px;}
+    .client-note{margin:0 0 18px;color:var(--muted);font-size:15px;}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px;}
+    @media (max-width:760px){.grid{grid-template-columns:1fr;}}
+    .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s;}
+    .card:hover,.card:focus-visible{border-color:var(--accent);transform:translateY(-2px);}
+    .card:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+    .type{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);margin:0 0 6px;}
+    .card h3{margin:0 0 8px;font-size:18px;line-height:1.3;}
+    .card p{margin:0 0 14px;color:var(--muted);font-size:14px;flex:1;}
+    .view{font-size:14px;font-weight:700;color:var(--accent);}
+    .features{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);}
+    .features ul{margin:12px 0 0;padding-left:20px;columns:2 260px;color:var(--muted);font-size:15px;}
+    .features li{margin-bottom:6px;break-inside:avoid;}
+    footer{margin-top:48px;color:var(--muted);font-size:13px;}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Email Development Portfolio</h1>
+      <p>Hand-coded, responsive HTML emails by Frank Collins. Every template is built from scratch with table-based layouts and inline CSS. No drag-and-drop builders.</p>
+      <p>Open any email to view it in your browser, or View the Page Code.</p>
+    </header>
+
+    <section aria-labelledby="work">
+      <h2 id="work">Emails</h2>
+      <div class="grid">
+        <a class="card" href="fastener-depot-stock-up.html">
+          <p class="type">The Fastener Depot &middot; Campaign</p>
+          <h3>Stock Up &amp; Save</h3>
+          <p>Bulk-buying campaign for an e-commerce fastener supplier, with a hero, free-shipping thresholds and a category grid that stacks on mobile. Uses the brand's Arimo and Libre Franklin fonts.</p>
+          <span class="view">View email &rarr;</span>
+        </a>
+        <a class="card" href="motherhood-ebook-promo.html">
+          <p class="type">The Motherhood &middot; Campaign</p>
+          <h3>eBook Promotion</h3>
+          <p>Lead-generation email for an influencer marketing agency's free guide, with a content preview and campaign results as social proof. Uses the brand's Bebas Neue and Montserrat fonts.</p>
+          <span class="view">View email &rarr;</span>
+        </a>
+        <a class="card" href="motherhood-blog-digest.html">
+          <p class="type">The Motherhood &middot; Newsletter</p>
+          <h3>Blog Digest</h3>
+          <p>Featured article plus a list of recent posts, with a thumbnail layout that stacks cleanly on mobile.</p>
+          <span class="view">View email &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
